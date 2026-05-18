@@ -1,11 +1,8 @@
 # Praktikum Kecerdasan Buatan - Pertemuan 8
 ## JST 3: Klasifikasi Gambar dengan Convolutional Neural Network (CNN)
 
-Nama: Muhammad Najmi Zahrian  
-NIM: H1D024038  
-Prodi: Teknik Informatika  
-Mata Kuliah: Praktikum Kecerdasan Buatan (KB)  
-
+Nama: Yakfi 'Arofah Yuhdika Muftiady
+NIM: H1D024114
 ---
 
 ### Deskripsi Proyek
